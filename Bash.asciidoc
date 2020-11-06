@@ -29,6 +29,8 @@ you are in a prompt.
 
 == Configuration ==
 
+=== Prompt ===
+
 Set any of the following to a non-empty value if you want to enable them.
 
   GIT_PS1_SHOWCOLORHINTS=1
