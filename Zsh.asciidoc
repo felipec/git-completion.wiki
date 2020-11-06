@@ -1,0 +1,56 @@
+Simply run `make install`.
+
+==== Completion ====
+
+Edit `~/.zshrc` and add the following:
+
+  fpath=(~/.local/share/git-completion/zsh $fpath)
+
+==== Prompt ====
+
+Source the prompt file in your `~/.zshrc`:
+
+  source ~/.local/share/git-completion/prompt.sh
+
+You need to add `$(__git_ps1)` to your PS1, for example in `~/.zshrc`:
+
+  setopt PROMPT_SUBST
+  PS1='%m %~$(__git_ps1 "[%s]") %# '
+
+If you want colors, simply add:
+
+  GIT_PS1_SHOWCOLORHINTS=1
+
+== Configuration ==
+
+=== Prompt ===
+
+Set any of the following to a non-empty value if you want to enable them.
+
+  GIT_PS1_SHOWCOLORHINTS=1
+  GIT_PS1_SHOWDIRTYSTATE=1
+
+GIT_PS1_SHOWDIRTYSTATE:: Unstaged (*) and staged (+) changes will be shown next to the branch name.
+GIT_PS1_SHOWSTASHSTATE:: If something is stashed, then a '$' will be shown next to the branch name.
+GIT_PS1_SHOWUNTRACKEDFILES:: If there're untracked files, then a '%' will be shown next to the branch name.
+GIT_PS1_SHOWCOLORHINTS:: If you would like a colored hint about the current dirty state.
+
+==== Other (non boolean) ====
+
+GIT_PS1_SHOWUPSTREAM:: If you would like to see the difference between `@` and its upstream, set this "auto". For more values see https://github.com/felipec/git-completion/blob/master/git-prompt.sh[here].
+GIT_PS1_STATESEPARATOR:: The separator between the branch name and the above state symbols by setting (default: `space`).
+GIT_PS1_DESCRIBE_STYLE:: If you would like to see more information about the identity of commits checked out as a detached HEAD. See more https://github.com/felipec/git-completion/blob/master/git-prompt.sh[here].
+
+=== Aliases ===
+
+By default aliases and custom commands are automatically handled, but you might
+have custom functions, for example:
+
+  glm() { git log ^master ${@:-HEAD} ; }
+
+There's no way for the completion to do the sensible thing here, unless you
+manually configure it.
+
+You can use Zsh's `compdef`:
+
+  compdef _git glm=git_log
