@@ -1,5 +1,3 @@
-== Installation ==
-
 Simply run `make install`.
 
 === Completion ===
