@@ -1,5 +1,7 @@
 == Installation ==
 
+Simply run `make install`.
+
 === Completion ===
 
 If you are using bash-completion you don't have to do anything else, but if
