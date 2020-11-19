@@ -6,6 +6,7 @@ Edit `~/.zshrc` and add the following:
 
 ```sh
 fpath=(~/.local/share/git-completion/zsh $fpath)
+```
 
 ==== Configuration ====
 
@@ -14,7 +15,6 @@ fpath=(~/.local/share/git-completion/zsh $fpath)
 
 GIT_COMPLETION_CHECKOUT_NO_GUESS:: Do not include "DWIM" suggestions in git-checkout and git-switch completion.
 GIT_COMPLETION_SHOW_ALL:: Suggest all options, including options which are typically hidden.
-```
 
 ==== Prompt ====
 
