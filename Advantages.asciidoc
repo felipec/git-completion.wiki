@@ -7,4 +7,4 @@ Better features:: The features supported are the ones Git developers value most.
 Proper switch/checkout completion::: Depending on the `--guess` and `--track` options.
 `send-email`::: The completion for `git send-email` has been much more tuned by Git developers.
 Automatic complex aliases::: The Git completion knows how to figure out the right completion for complex aliases.
-`-C`::: `git show -C other-repo <tab>` lists the correct branches (from "other-repo").
+`-C`::: `git -C other-repo show <tab>` lists the correct branches (from "other-repo").
