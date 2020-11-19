@@ -4,22 +4,30 @@ Simply run `make install`.
 
 Edit `~/.zshrc` and add the following:
 
-  fpath=(~/.local/share/git-completion/zsh $fpath)
+```sh
+fpath=(~/.local/share/git-completion/zsh $fpath)
+```
 
 ==== Prompt ====
 
 Source the prompt file in your `~/.zshrc`:
 
-  source ~/.local/share/git-completion/prompt.sh
+```sh
+source ~/.local/share/git-completion/prompt.sh
+```
 
 You need to add `$(__git_ps1)` to your PS1, for example in `~/.zshrc`:
 
-  setopt PROMPT_SUBST
-  PS1='%m %~$(__git_ps1 "[%s]") %# '
+```sh
+setopt PROMPT_SUBST
+PS1='%m %~$(__git_ps1 "[%s]") %# '
+```
 
 If you want colors, simply add:
 
-  GIT_PS1_SHOWCOLORHINTS=1
+```sh
+GIT_PS1_SHOWCOLORHINTS=1
+```
 
 For more options see https://github.com/felipec/git-completion/wiki/Prompt[Prompt].
 
@@ -28,7 +36,9 @@ For more options see https://github.com/felipec/git-completion/wiki/Prompt[Promp
 By default aliases and custom commands are automatically handled, but you might
 have custom functions, for example:
 
-  glm() { git log ^master ${@:-HEAD} ; }
+```sh
+glm() { git log ^master ${@:-HEAD} ; }
+```
 
 There's no way for the completion to do the sensible thing here, unless you
 manually configure it.
