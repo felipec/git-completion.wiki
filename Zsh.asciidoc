@@ -6,6 +6,14 @@ Edit `~/.zshrc` and add the following:
 
 ```sh
 fpath=(~/.local/share/git-completion/zsh $fpath)
+
+==== Configuration ====
+
+  GIT_COMPLETION_CHECKOUT_NO_GUESS=1
+  GIT_COMPLETION_SHOW_ALL=1
+
+GIT_COMPLETION_CHECKOUT_NO_GUESS:: Do not include "DWIM" suggestions in git-checkout and git-switch completion.
+GIT_COMPLETION_SHOW_ALL:: Suggest all options, including options which are typically hidden.
 ```
 
 ==== Prompt ====
@@ -46,3 +54,17 @@ manually configure it.
 You can use Zsh's `compdef`:
 
   compdef _git glm=git_log
+
+==== Complex aliases ====
+
+Git has the option to specify complex aliases, for example:
+
+```sh
+git config --global alias.func '!f() { function $@ ; }; f'
+```
+
+It is possible to specify the completion you want for such alias:
+
+```sh
+git config --global alias.func '!f() { : git log ; function $@ ; }; f'
+```
