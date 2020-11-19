@@ -9,6 +9,14 @@ not; you simply need to source this file in your `~/.bashrc`:
 source ~/.local/share/bash-completion/completions/git
 ```
 
+==== Configuration ====
+
+  GIT_COMPLETION_CHECKOUT_NO_GUESS=1
+  GIT_COMPLETION_SHOW_ALL=1
+
+GIT_COMPLETION_CHECKOUT_NO_GUESS:: Do not include "DWIM" suggestions in git-checkout and git-switch completion.
+GIT_COMPLETION_SHOW_ALL:: Suggest all options, including options which are typically hidden.
+
 === Prompt ===
 
 Source the prompt file in your `~/.bashrc`:
