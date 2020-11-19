@@ -46,3 +46,17 @@ You have to use the internal `__git_complete` function:
 If you want a shortcut for the git command itself:
 
   __git_complete g __git_main
+
+==== Complex aliases ====
+
+Git has the option to specify complex aliases, for example:
+
+```bash
+git config --global alias.func '!f() { function $@ ; }; f'
+```
+
+It is possible to specify the completion you want for such alias:
+
+```bash
+git config --global alias.func '!f() { : git log ; function $@ ; }; f'
+```
