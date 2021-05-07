@@ -8,4 +8,5 @@ Proper switch/checkout completion::: Depending on the `--guess` and `--track` op
 `send-email`::: The completion for `git send-email` has been much more tuned by Git developers.
 Automatic complex aliases::: The Git completion knows how to figure out the right completion for complex aliases.
 `-C`::: `git -C other-repo show <tab>` lists the correct branches (from "other-repo").
-All tests pass::: All the completion tests from Git's testing framework pass.
+
+All tests pass:: All the completion tests from Git's testing framework pass.
