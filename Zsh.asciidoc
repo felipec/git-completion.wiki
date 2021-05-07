@@ -1,5 +1,3 @@
-Simply run `make install`.
-
 ==== Completion ====
 
 Edit `~/.zshrc` and add the following:
