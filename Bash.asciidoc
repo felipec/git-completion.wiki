@@ -57,17 +57,19 @@ glm() { git log ^master ${@:-HEAD} ; }
 There's no way for the completion to do the sensible thing here, unless you
 manually configure it.
 
-You have to use the internal `__git_complete` function:
+You have to use the internal `git_complete` function:
 
 ```sh
-__git_complete glm _git_log
+__git_complete glm git_log
 ```
 
 If you want a shortcut for the git command itself:
 
 ```sh
-__git_complete g __git_main
+__git_complete g git
 ```
+
+For the `__git_complete` function to work you need to manually load the completion script, regardless if you have bash-completion installed or not.
 
 ==== Complex aliases ====
 
