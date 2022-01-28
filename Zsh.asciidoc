@@ -1,12 +1,23 @@
-==== Completion ====
+==== Installation ====
 
-Edit `~/.zshrc` and add the following:
+Simply do `make install`, or manually copy the files:
 
 ```sh
-fpath=(~/.local/share/git-completion/zsh $fpath)
+cp git-completion.zsh ~/.local/share/git-completion/zsh/_git
+cp git-prompt.sh ~/.local/share/git-completion/prompt.sh
 ```
 
-==== Configuration ====
+Then edit `~/.zshrc` and add the following:
+
+```zsh
+fpath=(~/.local/share/git-completion/zsh $fpath)
+
+source ~/.local/share/git-completion/prompt.sh
+```
+
+You can use any location you want, if you already have a `~/.zsh` directory you can place the script there.
+
+=== Completion configuration ===
 
   GIT_COMPLETION_CHECKOUT_NO_GUESS=1
   GIT_COMPLETION_SHOW_ALL=1
@@ -14,13 +25,7 @@ fpath=(~/.local/share/git-completion/zsh $fpath)
 GIT_COMPLETION_CHECKOUT_NO_GUESS:: Do not include "DWIM" suggestions in git-checkout and git-switch completion.
 GIT_COMPLETION_SHOW_ALL:: Suggest all options, including options which are typically hidden.
 
-==== Prompt ====
-
-Source the prompt file in your `~/.zshrc`:
-
-```sh
-source ~/.local/share/git-completion/prompt.sh
-```
+=== Prompt configuration ===
 
 You need to add `$(__git_ps1)` to your PS1, for example in `~/.zshrc`:
 
