@@ -31,7 +31,7 @@ zinit light felipec/git-completion
 git-completion is already bundled in https://ohmyz.sh[oh-my-zsh] as the `gitfast` plugin, so just enable it:
 
 ```zsh
-plugins=(gitfast)
+plugins=(... gitfast)
 ```
 
 === Completion configuration ===
