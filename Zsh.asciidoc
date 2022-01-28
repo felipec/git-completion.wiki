@@ -4,6 +4,7 @@ Simply do `make install`, or manually copy the files:
 
 ```sh
 cp git-completion.zsh ~/.local/share/git-completion/zsh/_git
+cp git-completion.bash ~/.local/share/bash-completion/completions/git
 cp git-prompt.sh ~/.local/share/git-completion/prompt.sh
 ```
 
