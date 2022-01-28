@@ -17,6 +17,23 @@ source ~/.local/share/git-completion/prompt.sh
 
 You can use any location you want, if you already have a `~/.zsh` directory you can place the script there.
 
+==== zinit ====
+
+If you are using https://github.com/zdharma-continuum/zinit[zinit], git-completion can be loaded as a plugin easily:
+
+```zsh
+zinit ice pick'git-prompt.sh'
+zinit light felipec/git-completion
+```
+
+==== Oh My Zsh ====
+
+git-completion is already bundled in https://ohmyz.sh[oh-my-zsh] as the `gitfast` plugin, so just enable it:
+
+```zsh
+plugins=(gitfast)
+```
+
 === Completion configuration ===
 
   GIT_COMPLETION_CHECKOUT_NO_GUESS=1
