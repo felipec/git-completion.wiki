@@ -1,4 +1,4 @@
-==== Installation ====
+=== Installation ===
 
 Simply do `make install`, or manually copy the files:
 
