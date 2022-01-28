@@ -22,7 +22,6 @@ You can use any location you want, if you already have a `~/.zsh` directory you 
 If you are using https://github.com/zdharma-continuum/zinit[zinit], git-completion can be loaded as a plugin easily:
 
 ```zsh
-zinit ice pick'git-prompt.sh'
 zinit light felipec/git-completion
 ```
 
