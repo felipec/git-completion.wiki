@@ -1,6 +1,6 @@
 === Installation ===
 
-Simply do ``make install`, or manually copy the files:
+Simply do `make install`, or manually copy the files:
 
 ```sh
 cp git-completion.bash ~/.local/share/bash-completion/completions/git
