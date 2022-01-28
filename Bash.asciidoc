@@ -1,13 +1,22 @@
-=== Completion ===
+=== Installation ===
 
-If you are using bash-completion you don't have to do anything else, but if
-not; you simply need to source this file in your `~/.bashrc`:
+Simply do ``make install`, or manually copy the files:
+
+```sh
+cp git-completion.bash ~/.local/share/bash-completion/completions/git
+cp git-prompt.sh ~/.local/share/git-completion/prompt.sh
+```
+
+Then source the files in your `~/.bashrc`:
 
 ```sh
 source ~/.local/share/bash-completion/completions/git
+source ~/.local/share/git-completion/prompt.sh
 ```
 
-==== Configuration ====
+If you have the https://github.com/scop/bash-completion[bash-completion] package installed the completion will be loaded automatically, so it's not necessary to source the script.
+
+=== Completion configuration ===
 
   GIT_COMPLETION_CHECKOUT_NO_GUESS=1
   GIT_COMPLETION_SHOW_ALL=1
@@ -15,13 +24,7 @@ source ~/.local/share/bash-completion/completions/git
 GIT_COMPLETION_CHECKOUT_NO_GUESS:: Do not include "DWIM" suggestions in git-checkout and git-switch completion.
 GIT_COMPLETION_SHOW_ALL:: Suggest all options, including options which are typically hidden.
 
-=== Prompt ===
-
-Source the prompt file in your `~/.bashrc`:
-
-```sh
-source ~/.local/share/git-completion/prompt.sh
-```
+=== Prompt configuration ===
 
 Change your PS1 (e.g. in `~/.bashrc`) to something that includes
 `$(__git_ps1)`, for example:
