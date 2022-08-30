@@ -33,7 +33,7 @@ Change your PS1 (e.g. in `~/.bashrc`) to something that includes
 PS1='\h \w$(__git_ps1 "[%s]") \$ '
 ```
 
-If you want to use colors, or a faster prompt, you need to use the
+If you want a slightly faster prompt (faster in Windows), you need to use the
 `PROMPT_COMMAND` mode instead:
 
 ```sh
