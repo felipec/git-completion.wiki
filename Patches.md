@@ -1,11 +1,20 @@
-45 patches on top of upstream git v2.32:
+51 patches on top of upstream git v2.37:
 
-* completion: fix __git_cmd_idx regression
-* completion: bash: fix prefix detection in branch.*
-* completion: fix for suboptions with value
-* completion: bash: fix for multiple dash commands
-* completion: bash: add correct suffix in variables
+* test: completion add test for __git_cmd_idx
+* test: add zsh completion tests
+* completion: fix __git_cmd_idx regression for zsh
+* completion: bash: trivial cleanup
 * completion: zsh: add higher-priority location
+* test: completion add test for __git_cmd_idx
+* test: add zsh completion tests
+* completion: fix __git_cmd_idx regression for zsh
+* completion: bash: trivial cleanup
+* completion: zsh: add higher-priority location
+* zsh: resolve symlink of script
+* zsh: simplify realpath dirname idiom
+* test: reset environment variables
+* completion: prompt: use generic colors
+* completion: fix for suboptions with value
 * completion: zsh: trivial improvement
 * completion: bash: do not modify COMP_WORDBREAKS
 * test: completion: fix currently typed words
@@ -28,8 +37,8 @@
 * completion: simplify __gitcomp
 * completion: bash: change suffix check in __gitcomp
 * completion: improve __gitcomp suffix code
-* completion: bash: simplify config_variable_name
 * test: completion: add missing test
+* completion: bash: simplify config_variable_name
 * completion: bash: improve __gitcomp description
 * completion: add __gitcomp_opts
 * completion: bash: cleanup __gitcomp* invocations
@@ -42,8 +51,5 @@
 * completion: zsh: add correct removable suffix
 * completion: bash: simplify _get_comp_words_by_ref()
 * completion: bash: refactor _get_comp_words_by_ref()
-* completion: bash: cleanup _get_comp_words_by_ref()
-* completion: bash: trivial cleanup
-* completion: bash: rename _get_comp_words_by_ref()
 
-Last patch series sent: [https://lore.kernel.org/git/20210618182518.697912-1-felipe.contreras@gmail.com/](https://lore.kernel.org/git/20210618182518.697912-1-felipe.contreras@gmail.com/).
+Last patch series sent: [completion: revamp](https://lore.kernel.org/git/20220830093138.1581538-1-felipe.contreras@gmail.com/T/#t).
