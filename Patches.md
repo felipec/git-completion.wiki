@@ -52,4 +52,4 @@
  * completion: bash: trivial cleanup
  * completion: bash: rename _get_comp_words_by_ref()
 
-Last patch series sent: [completion: git-completion 2.0 patches](https://lore.kernel.org/git/20230401084626.304356-1-felipe.contreras@gmail.com/T/#t).
+Last patch series sent: [completion: git-completion 2.0 patches](https://lore.kernel.org/git/20230401084626.304356-1-felipe.contreras@gmail.com/T/#m60780d9b6e03bed085ecb5b30c72f6bae67ff670).
