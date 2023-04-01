@@ -1,4 +1,4 @@
-51 patches on top of upstream git v2.40:
+51 patches on top of upstream Git 2.40:
 
  * test: fix build for zsh
  * test: completion: add zsh tests
